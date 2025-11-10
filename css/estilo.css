@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+/* CENTRADO DE LA APLICACIÓN */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f5; /* Fondo suave */
+    padding: 20px;
+}
+
+#app-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra el menú sobre el canvas */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    background-color: #ffffff;
+    padding: 15px;
+}
+
+/* ESTILO DEL CANVAS */
+canvas{
+    border: 2px solid #ccc; /* Contorno sólido y elegante */
+    border-radius: 8px;
+    background-color: #ffffff; /* Asegurar fondo blanco */
+    margin-top: 15px; /* Separación del menú */
+}
+
+/* ESTILO DEL MENÚ */
+#menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px; 
+    padding: 10px;
+    background-color: #e9e9e9;
+    border-radius: 5px;
+    width: 100%; 
+    align-items: center;
+    justify-content: center; 
+}
+
+/* Separador visual para agrupar */
+.separator {
+    width: 1px;
+    height: 25px;
+    background-color: #ccc;
+    margin: 0 5px;
+}
+
+/* ESTILO DE BOTONES */
+button, .custom-file-upload {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s, transform 0.1s;
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    white-space: nowrap;
+}
+
+button:hover, .custom-file-upload:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+}
+
+/* ESTILO ESPECÍFICO PARA EL BOTÓN DE LIMPIAR */
+#btnLimpiar {
+    background-color: #dc3545;
+}
+#btnLimpiar:hover {
+    background-color: #c82333;
+}
+
+/* ESTILO DE LABELS E INPUTS DE COLOR */
+#menu label {
+    font-size: 0.9em;
+    color: #333;
+    white-space: nowrap;
+}
+
+input[type="color"] {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
